@@ -1,12 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SIJI’S Luxe & Sparkle Cleaning</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SIJI’S Luxe & Sparkle Cleaning offers standard, deep, and move-in or move-out house cleaning in Columbus, Grandview Lake, and Franklin, Indiana.">
+  <title>SIJI’S Luxe & Sparkle Cleaning | Columbus, Indiana</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-    <h1>SIJI’S Luxe & Sparkle Cleaning</h1>
-    <p>Welcome! Our cleaning services website is coming soon.</p>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="SIJI’S Luxe and Sparkle Cleaning home"><span class="brand-name">SIJI’S</span><span class="brand-detail">LUXE &amp; SPARKLE CLEANING</span></a>
+      <button class="menu-toggle" type="button" aria-controls="main-navigation" aria-expanded="false" hidden>Menu</button>
+      <nav id="main-navigation" aria-label="Main navigation">
+        <a href="#home">Home</a><a href="#services">Services</a><a href="#service-areas">Service Areas</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content" tabindex="-1">
+    <section class="hero container" id="home" aria-labelledby="hero-heading">
+      <div class="hero-copy">
+        <p class="eyebrow">A little luxe. A lot of sparkle.</p>
+        <h1 id="hero-heading">A fresh home.<br>A lighter day.</h1>
+        <p class="hero-location">House cleaning in Columbus, Indiana</p>
+        <p>From everyday upkeep to a deeper clean, let us help make your space feel welcoming again.</p>
+        <a class="button" href="#contact">Request a free quote</a>
+        <p class="small-note">Free in-home walkthroughs. Supplies and equipment included.</p>
+      </div>
+      <figure class="hero-art">
+        <img src="clean-home.svg" alt="Illustration of a tidy living room with a sofa, houseplant, and sunlight through a window." width="640" height="560">
+        <figcaption>Care for the place you call home.</figcaption>
+      </figure>
+    </section>
+    <section class="services section" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <p class="eyebrow">A clean for every chapter</p>
+        <h2 id="services-heading">Our cleaning services</h2>
+        <p class="section-intro">Choose the care that fits your home. Weekly, biweekly, and monthly visits are available.</p>
+        <div class="service-grid">
+          <article class="service-card"><span class="service-symbol" aria-hidden="true">✧</span><h3>Standard cleaning</h3><p>Routine care to freshen your kitchen, bathrooms, floors, and living spaces. Bed making is included.</p></article>
+          <article class="service-card"><span class="service-symbol" aria-hidden="true">✦</span><h3>Deep cleaning</h3><p>Extra attention for a more thorough refresh, including baseboards and the details that need additional care.</p></article>
+          <article class="service-card"><span class="service-symbol" aria-hidden="true">⌂</span><h3>Move-in / move-out</h3><p>Get an empty home ready for its next chapter. Cleaning inside empty cabinets is included.</p></article>
+        </div>
+        <div class="extras"><h3>A little extra help</h3><p>Ask about inside refrigerator cleaning, inside oven cleaning, and pantry organizing during your walkthrough.</p></div>
+      </div>
+    </section>
+    <section class="container section areas" id="service-areas" aria-labelledby="areas-heading">
+      <div><p class="eyebrow">Close to home</p><h2 id="areas-heading">Where we clean</h2><p>Serving homes in these Indiana communities.</p></div>
+      <ul class="area-list"><li>Columbus</li><li>Grandview Lake</li><li>Franklin</li></ul>
+    </section>
+    <section class="contact section" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div><p class="eyebrow">Let’s plan your next clean</p><h2 id="contact-heading">Start with a free walkthrough.</h2><p>Tell us about your space and the cleaning you need. We provide a personalized quote after an in-home walkthrough.</p><p class="contact-placeholder">Business phone and email will be added here.</p></div>
+        <div class="contact-details"><h3>Before your visit</h3><dl><dt>Business hours</dt><dd>Monday–Friday, 8 AM–8 PM</dd><dt>Scheduling</dt><dd>Please book at least one week ahead.</dd><dt>Rescheduling or cancellation</dt><dd>Please give 48 hours’ notice. No cancellation fee.</dd><dt>Your supplies</dt><dd>We bring all cleaning supplies and equipment. You can be home or away.</dd></dl></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><p>SIJI’S Luxe &amp; Sparkle Cleaning<br><span>Columbus, Indiana</span></p><a href="#home">Back to top</a></div></footer>
 </body>
 </html>
