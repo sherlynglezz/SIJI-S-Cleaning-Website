@@ -1,46 +1,25 @@
-# SIJI’S Luxe & Sparkle Cleaning
+# SIJI’S Luxe & Sparkle Cleaning - Module 4
 
-Module 3 Website Development Project Prep Work. This informational website builds on the Module 2 desktop and mobile homepage wireframe.
+This revised draft follows the supplied Website Self-Audit Checklist.
 
-## Files
+## Pages
 
-- `index.html` contains the homepage content and semantic structure.
-- `styles.css` provides the colors, typography, and responsive layouts.
-- `script.js` controls the mobile navigation menu.
-- `clean-home.svg` is an original living room illustration for this project.
+Home (`index.html`), Services (`services.html`), Service Areas (`service-areas.html`), About & FAQ (`about.html`), and Contact (`contact.html`). All pages share `styles.css` and `script.js`. Four original SVG assets include a typographic logo and three cleaning illustrations.
 
-Open `index.html` in a browser to preview locally. No installation or build is needed. Keep all four website files together.
+## Audit changes
 
-## Wireframe implementation
+Expanded the one-page draft to five linked pages. Added a service comparison table, three external resource links, a JavaScript form with labels, inline validation, and an accessible result summary. Added an image logo linked to Home and three illustrations with descriptive alt text. Increased mobile controls to at least 46px. Added keywords to headings, unique titles and descriptions, and clear current-page navigation. Preserved the skip link, keyboard focus, responsive layouts, and confirmed service policies.
 
-The homepage includes the business name and navigation, a heading and quote link beside a visual, three service cards, service areas, contact information, and a footer. At 700px and below, the columns stack and the navigation becomes a menu. The illustration fills the wireframe's photo position.
+## Form and privacy
 
-## Accessibility features
+The contact form is clearly marked as a demonstration. It processes inputs locally and displays a summary. It does not send email, create bookings, or save entered information. Test with example data. Business phone and email still need owner confirmation. Do not treat the preview as a customer inquiry system. No social media or third-party backlinks have been claimed.
 
-The page includes English language metadata, a descriptive title, header/navigation/main/footer landmarks, an ordered heading hierarchy, a skip link, descriptive image alternative text, visible keyboard focus, readable colors, responsive text, and a mobile menu button with `aria-controls` and synchronized `aria-expanded`. Decorative service symbols are hidden from assistive technology. Navigation remains usable when JavaScript is disabled. Links describe their destinations.
+## Preview
 
-## Contact information
+Open index.html in a browser with all files in the same folder. Follow navigation links to all five pages. At narrow sizes, test Menu, Close menu, and Escape. Use Tab to test navigation, form fields, table scroll, and FAQ disclosures. On Contact, leave a field to see validation, then enter example data and preview a request.
 
-The contact section currently has a clearly labeled placeholder for the business phone and email. Replace that paragraph with verified contact details before using the site for customer inquiries. The quote link takes visitors to this section. This static class project has no booking form or message submission service.
+## Publish
 
-## Publishing on GitHub Pages
+Upload every file in this folder to the root of https://github.com/sherlynglezz/SIJI-S-Cleaning-Website and commit. Keep GitHub Pages set to main and / (root). Existing clean-home.svg can remain unused. Open https://sherlynglezz.github.io/SIJI-S-Cleaning-Website/ after deployment and check all five pages. The accompanying checklist distinguishes the live Module 3 audit from changes prepared in this Module 4 draft.
 
-Use the existing `SIJI-S-Cleaning-Website` repository. Upload `index.html`, `styles.css`, `script.js`, and `clean-home.svg` into the repository root. Upload this README if desired. The new index replaces the original coming-soon page. Preserve unrelated existing repository files.
-
-In Settings > Pages, select Deploy from a branch, main, and / (root), then Save. Wait for GitHub's deployment to finish and open the published URL shown there.
-
-Repository: https://github.com/sherlynglezz/SIJI-S-Cleaning-Website
-
-Expected Pages URL: https://sherlynglezz.github.io/SIJI-S-Cleaning-Website/
-
-Submit both URLs in Canvas after confirming the deployed page loads. Follow the assignment's zyBook sandbox practice requirement before uploading.
-
-## Manual checks
-
-- Use Tab and Enter to follow the skip link, navigation, and quote link.
-- At a narrow viewport, open and close the menu and try Escape while a menu link has focus.
-- Resize the page and confirm the cards stack and the page has no horizontal scrolling.
-- Zoom to 200% and confirm text and links remain usable.
-- Disable JavaScript and confirm the navigation links remain visible.
-
-Reference: https://docs.github.com/en/pages/quickstart
+Formal HTML/CSS validator results and publication of these new files are still pending.
