@@ -30,43 +30,54 @@ navigation.addEventListener('keydown', (event) => {
 mobileLayout.addEventListener('change', updateNavigation);
 updateNavigation();
 
-// Build an in-browser request preview. No network request or storage is used.
+// A service or area link can preselect a valid option in the preview form.
 const quoteForm = document.querySelector('#quote-form');
 if (quoteForm) {
-  quoteForm.hidden = false;
-  const fields = [...quoteForm.querySelectorAll('input, select')];
+  const requiredFields = [...quoteForm.querySelectorAll('select[required]')];
   const result = document.querySelector('#request-result');
-  const summary = document.querySelector('#request-summary');
+  const preferences = new URLSearchParams(window.location.search);
+
+  requiredFields.forEach(field => {
+    const preferredValue = preferences.get(field.name);
+    if ([...field.options].some(option => option.value === preferredValue)) {
+      field.value = preferredValue;
+    }
+  });
+
   function validateField(field) {
     const error = document.getElementById(field.getAttribute('aria-describedby'));
-    let message = '';
-    if (!field.value.trim()) message = 'Please complete this field.';
-    else if (field.validity.typeMismatch) message = 'Enter an email address such as name@example.com.';
-    field.setAttribute('aria-invalid', String(Boolean(message)));
-    error.textContent = message;
-    error.hidden = !message;
-    return !message;
+    const invalid = !field.value;
+    field.setAttribute('aria-invalid', String(invalid));
+    error.textContent = invalid ? `Choose a ${field.name === 'area' ? 'service area' : 'cleaning service'}.` : '';
+    error.hidden = !invalid;
+    return !invalid;
   }
-  fields.forEach(field => {
+
+  requiredFields.forEach(field => {
     field.addEventListener('blur', () => validateField(field));
-    field.addEventListener('input', () => {
-      result.hidden = true;
-      summary.textContent = '';
-      if (field.getAttribute('aria-invalid') === 'true') validateField(field);
-    });
-    field.addEventListener('change', () => { result.hidden = true; validateField(field); });
   });
+
+  quoteForm.addEventListener('change', event => {
+    result.hidden = true;
+    if (event.target.required) validateField(event.target);
+  });
+
   quoteForm.addEventListener('submit', event => {
     event.preventDefault();
-    const valid = fields.map(validateField);
-    if (valid.includes(false)) {
+    const firstInvalidField = requiredFields.filter(field => !validateField(field))[0];
+    if (firstInvalidField) {
       result.hidden = true;
-      fields[valid.indexOf(false)].focus();
+      firstInvalidField.focus();
       return;
     }
-    const data = new FormData(quoteForm);
-    summary.textContent = `${data.get('firstName').trim()}, your preview is for ${data.get('service')} in ${data.get('area')}. Example contact email: ${data.get('email').trim()}.`;
+
+    for (const name of ['service', 'area', 'frequency']) {
+      const selection = quoteForm.elements.namedItem(name).selectedOptions[0];
+      document.getElementById(`summary-${name}`).textContent = selection.textContent;
+    }
     result.hidden = false;
     result.focus();
   });
+
+  quoteForm.hidden = false;
 }

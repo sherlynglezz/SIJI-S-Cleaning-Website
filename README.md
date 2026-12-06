@@ -1,25 +1,28 @@
-# SIJI’S Luxe & Sparkle Cleaning - Module 4
+# SIJI’S Luxe & Sparkle Cleaning · Module 5 First Drafted Website
 
-This revised draft follows the supplied Website Self-Audit Checklist.
+This website introduces the cleaning services and service areas of SIJI’S Luxe & Sparkle Cleaning in Indiana. It has five pages: Home, Services, Service Areas, About & FAQ, and Contact.
 
-## Pages
+## Module 5 self-review notes
 
-Home (`index.html`), Services (`services.html`), Service Areas (`service-areas.html`), About & FAQ (`about.html`), and Contact (`contact.html`). All pages share `styles.css` and `script.js`. Four original SVG assets include a typographic logo and three cleaning illustrations.
+| Review item | Update and where to verify |
+| --- | --- |
+| Clear navigation | Home links to the service comparison and request preview. The main menu appears on all five pages and identifies the current page. The home logo returns visitors to Home. |
+| Marketing and engagement | The home page identifies the main service and location. Service and city links preselect an option in the request preview. The pricing FAQ explains the free walkthrough and links back to the comparison. |
+| Search visibility | Every page has its own title, description, and main heading. The Services title names the core services and Columbus, Indiana. Canonical URLs point to the main version of each page, including Contact with no query parameters. Descriptive link text and image alternatives give visitors more context. |
+| Public contact details | The Contact page lists the phone and email published on the official business website. Visitors can open the business quote form from the same page. |
+| Form and privacy | The request preview asks only for the service, service area, and optional visit frequency. The form identifies missing selections and displays a summary in the browser. It sends no message, books no appointment, and uses no storage. |
+| Layout and accessibility | The site includes a skip link, visible keyboard focus, labeled controls, a narrow-screen menu, and a scrollable comparison table. The FAQ opens with standard HTML disclosure controls. |
 
-## Audit changes
+The annotated Website Peer Review Checklist accompanies this draft. It records verification results and flags backlinks for follow-up.
 
-Expanded the one-page draft to five linked pages. Added a service comparison table, three external resource links, a JavaScript form with labels, inline validation, and an accessible result summary. Added an image logo linked to Home and three illustrations with descriptive alt text. Increased mobile controls to at least 46px. Added keywords to headings, unique titles and descriptions, and clear current-page navigation. Preserved the skip link, keyboard focus, responsive layouts, and confirmed service policies.
+## Preview and publish
 
-## Form and privacy
+1. Open `index.html` with all the files in the same folder.
+2. Follow **Compare cleaning options**, then **Plan deep cleaning**. Confirm that Deep cleaning is selected. Choose an area and select **Preview request**.
+3. On GitHub, upload the package contents to the root of the existing repository and commit to `main`. The GitHub Pages setting already used for class is `main` and `/(root)`.
+4. Open the updated website on a phone. Test the menu, the Contact links, and the request preview. Submit both links in Canvas after confirming the update is live.
 
-The contact form is clearly marked as a demonstration. It processes inputs locally and displays a summary. It does not send email, create bookings, or save entered information. Test with example data. Business phone and email still need owner confirmation. Do not treat the preview as a customer inquiry system. No social media or third-party backlinks have been claimed.
+- Website: https://sherlynglezz.github.io/SIJI-S-Cleaning-Website/
+- GitHub repository: https://github.com/sherlynglezz/SIJI-S-Cleaning-Website
 
-## Preview
-
-Open index.html in a browser with all files in the same folder. Follow navigation links to all five pages. At narrow sizes, test Menu, Close menu, and Escape. Use Tab to test navigation, form fields, table scroll, and FAQ disclosures. On Contact, leave a field to see validation, then enter example data and preview a request.
-
-## Publish
-
-Upload every file in this folder to the root of https://github.com/sherlynglezz/SIJI-S-Cleaning-Website and commit. Keep GitHub Pages set to main and / (root). Existing clean-home.svg can remain unused. Open https://sherlynglezz.github.io/SIJI-S-Cleaning-Website/ after deployment and check all five pages. The accompanying checklist distinguishes the live Module 3 audit from changes prepared in this Module 4 draft.
-
-Formal HTML/CSS validator results and publication of these new files are still pending.
+SEO references: [Michigan Tech's site ranking guide](https://www.mtu.edu/umc/services/websites/seo/) and [Google's SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide).
